@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>QuickCart</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>QuickCart</h1>
+    <input type="text" id="search" placeholder="Search groceries..." onkeyup="searchItems()">
+    <button id = "cart_icon" onclick="showCart()">Cart 🛒 (<span id="count">0</span>)</button>
+</header>
+
+<section class="banner">
+    <h2>Fresh Groceries Delivered Fast</h2>
+</section>
+
+<h2>Fruits & Vegetables</h2>
+<div class="container" id="products"></div>
+
+<h2>Dairy Products</h2>
+<div class="container" id="dairy"></div>
+
+<!-- Cart -->
+<div id="cartBox" class="cart">
+    <h2>Your Cart</h2>
+    <ul id="cartItems"></ul>
+    <p>Total: ₹<span id="total">0</span></p>
+    <button id="payment" onclick="checkout()">Proceed to Payment</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

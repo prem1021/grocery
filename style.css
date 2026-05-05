@@ -1,0 +1,83 @@
+body {
+    font-family: Arial;
+    margin: 0;
+    background: #f5f5f5;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    background: green;
+    color: white;
+    padding: 15px;
+    align-items: center;
+}
+
+header input {
+    width: 40%;
+    padding: 8px;
+}
+
+#search{
+    height: 30px;
+}
+#cart_icon{
+    font-size: large;
+    font-weight: bold;
+}
+
+.banner {
+    background: lightgreen;
+    padding: 20px;
+    text-align: center;
+}
+
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding: 20px;
+}
+
+.card {
+    background: white;
+    padding: 10px;
+    width: 150px;
+    text-align: center;
+    border-radius: 8px;
+}
+
+.card img {
+    width: 100%;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+button {
+    background: green;
+    color: white;
+    padding: 5px;
+    border: none;
+    cursor: pointer;
+}
+
+.cart {
+    position: fixed;
+    right: 0;
+    top: 0;
+    background: white;
+    width: 250px;
+    height: 100%;
+    padding: 10px;
+    display: none;
+    border-radius: 15px;
+}
+
+#payment{
+    border-radius: 5px;
+}
+#search {
+    border-radius: 15px;
+    border: none;
+}
